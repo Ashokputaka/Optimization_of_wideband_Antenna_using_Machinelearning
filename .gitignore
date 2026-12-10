@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Trained model files: regenerate with `python train_model.py`
+models/*.pkl
+models/best_config_lookup.csv
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
